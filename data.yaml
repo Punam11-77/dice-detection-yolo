@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['dice_1', 'dice_2', 'dice_3', 'dice_4', 'dice_5', 'dice_6']
+
+roboflow:
+  workspace: dicedetection-ok2jm
+  project: dice-detection-iuk7h
+  version: 1
+  license: Private
+  url: https://app.roboflow.com/dicedetection-ok2jm/dice-detection-iuk7h/1
