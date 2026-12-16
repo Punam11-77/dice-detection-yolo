@@ -1,7 +1,8 @@
-# Dice-Detection-Yolo
+# Dice-Detection-Yolov8
 
 ## Project Overview
 This project focuses on detecting and recognizing dice values using an Intel RealSense D435i camera and the YOLO object detection framework. The system captures images of dice, classifies the visible face value, and serves as a foundation for future integration with a UR robot for automated inspection and handling tasks.
+The goal is to recognize dice numbers (1–6) from camera images and eventually integrate the detection system with a robotic setup
 
 ### Objectives
 The objectives of this project are:
@@ -30,7 +31,7 @@ The following software tools were used:
 -Visual Studio Code
 
 ## Dataset Collection
-Images were collected using the Intel RealSense D435i camera positioned above the workspace.
+Images were collected using the Intel RealSense D435i camera positioned above the workspace.The dataset was prepared and annotated using Roboflow.
 
 Dataset statistics:
 
@@ -43,19 +44,30 @@ Dice Classes:
 -dice_5
 -dice_6
 
+## Training images - 363
+## Validation images - 103
+## Testing images - 52
+## Total images : 518
+
 Different orientations and positions of the dice were captured to improve model robustness.
+The dataset was checked using a Python script to verify class distribution, annotation counts, and missing labels.
 
-## Data Annotation
-All images were uploaded to Roboflow and manually annotated.
+All existing annotations passed the structural checks.
 
-Each dice image was assigned one of six classes corresponding to the visible face value:
--dice_1
--dice_2
--dice_3
--dice_4
--dice_5
--dice_6
-The annotated dataset was exported in YOLO format.
+
+## Model Training
+
+A YOLOv8 Nano model was trained for 50 epochs using the existing dataset.
+
+The retrained model was saved separately to preserve the previous model and original dataset.
+
+Training configuration:
+
+Model: YOLOv8n
+Epochs: 50
+Image size: 640 × 640
+Framework: Ultralytics
+Training device: CPU
 
 ## Training Workflow
 -RealSense Camera
@@ -72,6 +84,39 @@ The annotated dataset was exported in YOLO format.
         ↓
 -Real-Time Detection
 
+
+## Technologies Used
+Python 3.12
+Ultralytics YOLOv8
+OpenCV
+Intel RealSense D435i
+Roboflow
+Visual Studio Code
+
+
+## Model Validation Results
+
+The retrained model was evaluated using 103 validation images.
+
+Precision result - 99.6%
+Recall result -	100%
+mAP@50 result - 100%
+mAP@50:95 result - 82.7%
+
+The results show strong dice detection performance on the existing validation dataset.
+
+However, further evaluation is required to assess performance on unseen images and different viewing angles.
+
+
+## Camera Testing
+
+The initial model was tested using an Intel RealSense D435i camera.
+
+Images were captured from different viewing angles, and the model successfully generated dice number predictions.
+
+Further testing is needed to verify prediction accuracy under different orientations and lighting conditions.
+
+
 ## Project Status
 ### Completed:
 
@@ -79,16 +124,15 @@ The annotated dataset was exported in YOLO format.
 - Image collection
  -Image annotation
 - Dataset export
+- Trained and retrained the YOLOv8 model
+- Model validation completed
+  
 
-### In Progress:
-
-- YOLO model training
-- Model evaluation
- -Real-time detection
 
 ### Future Work:
 
- -UR robot integration
-- Dice sorting automation
+ -UR robot integration.
+- Clarify and implement angle recognition
  -Real-time robotic decision making
+
 
