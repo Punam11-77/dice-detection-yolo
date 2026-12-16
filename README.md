@@ -128,6 +128,10 @@ Further testing is needed to verify prediction accuracy under different orientat
 - Model validation completed
   
 
+## I've made good progress with the dice detection project. The model can recognize dice numbers, and I've added an initial angle estimation feature using OpenCV.
+
+## I've tested the program on 363 images and saved the results. The current angle represents the dice's rotation in the image, so I'm now working on improving it to meet the camera viewing-angle requirement."
+
 
 ### Future Work:
 
