@@ -132,6 +132,9 @@ Further testing is needed to verify prediction accuracy under different orientat
 
 ## I've tested the program on 363 images and saved the results. The current angle represents the dice's rotation in the image, so I'm now working on improving it to meet the camera viewing-angle requirement."
 
+<img width="883" height="302" alt="image" src="https://github.com/user-attachments/assets/7cd4cbf9-0ce9-444f-9a70-9f82dafa2afb" />
+
+
 
 ### Future Work:
 
