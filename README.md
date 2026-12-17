@@ -137,6 +137,8 @@ Further testing is needed to verify prediction accuracy under different orientat
 
 <img width="845" height="391" alt="image" src="https://github.com/user-attachments/assets/c10f77c6-96ee-428d-87c8-1531da369fb5" />
 
+<img width="528" height="389" alt="image" src="https://github.com/user-attachments/assets/0073a9da-a786-4a87-a982-96d702c1161c" />
+
 
 ### Future Work:
 
