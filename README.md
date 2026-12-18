@@ -180,6 +180,17 @@ Further testing is needed to verify prediction accuracy under different orientat
 <img width="528" height="389" alt="image" src="https://github.com/user-attachments/assets/0073a9da-a786-4a87-a982-96d702c1161c" />
 
 
+### Example Inference Result
+
+The YOLOv8 model was tested on an existing dice image.
+
+**Prediction:**
+- Detected class: dice_2
+- Confidence: 88%
+
+![YOLOv8 Dice Detection Result](dice_prediction_example.jpg)
+
+
 ## Angle Estimation
 
 An experimental OpenCV-based method was implemented to estimate 2D dice rotation using:
