@@ -8,9 +8,13 @@ The goal is to recognize dice numbers (1–6) from camera images and eventually 
 The objectives of this project are:
 
 Detect dice using computer vision and Roboflow
+
 Recognize dice face values (1-6)
+
 Train a YOLO model using a custom dataset
+
 Use Intel RealSense camera for image acquisition
+
 Prepare for future robot integration
 
 ## Hardware
@@ -71,33 +75,54 @@ The retrained model was saved separately to preserve the previous model and orig
 Training configuration:
 
 Model: YOLOv8n
+
 Epochs: 50
+
 Image size: 640 × 640
+
 Framework: Ultralytics
+
 Training device: CPU
 
 ## Training Workflow
 -RealSense Camera
+
         ↓
+        
 -Image Collection
+
         ↓
+        
 -Annotation (Roboflow)
+
         ↓
+        
 -Dataset Export
+
         ↓
+        
 -YOLOv8 Training
+
         ↓
+        
 -Model Testing
+
         ↓
+        
 -Real-Time Detection
 
 
 ## Technologies Used
 Python 3.12
+
 Ultralytics YOLOv8
+
 OpenCV
+
 Intel RealSense D435i
+
 Roboflow
+
 Visual Studio Code
 
 
@@ -106,8 +131,11 @@ Visual Studio Code
 The retrained model was evaluated using 103 validation images.
 
 Precision result - 99.6%
+
 Recall result -	100%
+
 mAP@50 result - 100%
+
 mAP@50:95 result - 82.7%
 
 The results show strong dice detection performance on the existing validation dataset.
@@ -128,10 +156,15 @@ Further testing is needed to verify prediction accuracy under different orientat
 ### Completed:
 
  -RealSense camera setup
+ 
 - Image collection
+- 
  -Image annotation
+  
 - Dataset export
+- 
 - Trained and retrained the YOLOv8 model
+- 
 - Model validation completed
   
 
