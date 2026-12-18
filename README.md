@@ -17,17 +17,24 @@ Prepare for future robot integration
 The following hardware was used:
 
 -Intel RealSense D435i Camera
+
 -Computer running Windows
+
 -Custom dice dataset
+
 -UR Robot (future integration)
 
 ## Software
 The following software tools were used:
 
 -Python
+
 -OpenCV
+
 -Roboflow
+
 -Ultralytics YOLOv8
+
 -Visual Studio Code
 
 ## Dataset Collection
@@ -139,6 +146,21 @@ Further testing is needed to verify prediction accuracy under different orientat
 
 <img width="528" height="389" alt="image" src="https://github.com/user-attachments/assets/0073a9da-a786-4a87-a982-96d702c1161c" />
 
+
+## Angle Estimation
+
+An experimental OpenCV-based method was implemented to estimate 2D dice rotation using:
+
+Canny edge detection
+Contour detection
+Minimum-area rectangle analysis
+
+However, this method does not calculate the actual camera viewing angle.
+
+## Current Limitations
+The dataset does not yet meet the required minimum of 80 training and 20 validation images per dice number.
+Some 2D rotation estimates are unreliable.
+Numerical camera viewing-angle estimation has not been validated.
 
 ### Future Work:
 
