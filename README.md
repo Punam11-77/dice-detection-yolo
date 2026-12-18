@@ -190,6 +190,17 @@ The YOLOv8 model was tested on an existing dice image.
 
 ![YOLOv8 Dice Detection Result](dice_prediction_example.jpg)
 
+### Running Inference
+
+Place your image in the project folder and name it
+`test_image.jpg`, or use the actual path to your image.
+
+## Run:
+
+```cmd
+python inference.py --model models/best.pt --source test_image.jpg
+
+
 
 ## Angle Estimation
 
